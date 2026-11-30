@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  *, ::before, ::after {
+    @apply transition-colors duration-300 ease-in-out;
+  }
+}
+
+@theme {
+  --color-base: var(--base);
+  --color-mantle: var(--mantle);
+  --color-crust: var(--crust);
+  --color-accent-main: var(--accent-main);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-text: var(--text);
+  --color-subtext1: var(--subtext1);
+  --color-subtext0: var(--subtext0);
+  --color-overlay2: var(--overlay2);
+  --color-overlay1: var(--overlay1);
+  --color-overlay0: var(--overlay0);
+  --background-image-desktop-image: var(--theme-image);
+  --color-close: var(--close);
+  --color-minim: var(--minim);
+  --color-maxim: var(--maxim);
+  --font-jetbrains: "JetBrains Mono", monospace;
+}
+
+[data-theme="light_teal"] {
+  --base: #eff1f5;
+  --mantle: #e6e9ef;
+  --crust: #dce0e8;
+  --accent-main: #179299;
+  --accent-secondary: #fe640b;
+  --text: #4c4f69;
+  --subtext1: #5c5f77;
+  --subtext0: #6c6f85;
+  --overlay2: #7c7f93;
+  --overlay1: #8c8fa1;
+  --overlay0: #9ca0b0;
+  --theme-image: url("/backgrounds/portfolio_website_background_light_teal.png");
+  --close: #d20f39;
+  --minim: #df8e1d;
+  --maxim: #40a02b;
+}
+
+[data-theme="light_blue"] {
+  --base: #eff1f5;
+  --mantle: #e6e9ef;
+  --crust: #dce0e8;
+  --accent-main: #1e66f5;
+  --accent-secondary: #e64553;
+  --text: #4c4f69;
+  --subtext1: #5c5f77;
+  --subtext0: #6c6f85;
+  --overlay2: #7c7f93;
+  --overlay1: #8c8fa1;
+  --overlay0: #9ca0b0;
+  --theme-image: url("/backgrounds/portfolio_website_background_light_blue.png");
+  --close: #d20f39;
+  --minim: #df8e1d;
+  --maxim: #40a02b;
+}
+
+[data-theme="dark_teal"] {
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+  --accent-main: #94e2d5;
+  --accent-secondary: #fab387;
+  --text: #cdd6f4;
+  --subtext1: #bac2de;
+  --subtext0: #a6adc8;
+  --overlay2: #9399b2;
+  --overlay1: #7f849c;
+  --overlay0: #6c7086;
+  --theme-image: url("/backgrounds/portfolio_website_background_dark_teal.png");
+  --close: #f38ba8;
+  --minim: #f9e2af;
+  --maxim: #a6e3a1;
+}
+
+[data-theme="dark_blue"] {
+  --base: #1e1e2e;
+  --mantle: #181825;
+  --crust: #11111b;
+  --accent-main: #89dceb;
+  --accent-secondary: #eba0ac;
+  --text: #cdd6f4;
+  --subtext1: #bac2de;
+  --subtext0: #a6adc8;
+  --overlay2: #9399b2;
+  --overlay1: #7f849c;
+  --overlay0: #6c7086;
+  --theme-image: url("/backgrounds/portfolio_website_background_dark_blue.png");
+  --close: #f38ba8;
+  --minim: #f9e2af;
+  --maxim: #a6e3a1;
+}
+
+body {
+  background: var(--base);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
