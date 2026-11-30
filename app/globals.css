@@ -24,6 +24,7 @@
   --color-close: var(--close);
   --color-minim: var(--minim);
   --color-maxim: var(--maxim);
+  --font-jetbrains: "JetBrains Mono", monospace;
 }
 
 [data-theme="light_teal"] {

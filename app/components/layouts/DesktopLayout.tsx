@@ -8,7 +8,7 @@ import { TASKBAR_HEIGHT } from '@/lib/constants';
 
 export default function DesktopLayout() {
 return (
-    <main className="relative h-screen w-screen overflow-hidden bg-cover bg-center bg-no-repeat bg-desktop-image selection:bg-accent-main selection:text-crust">
+    <main className="relative h-screen w-screen overflow-hidden bg-cover bg-center bg-no-repeat bg-desktop-image selection:bg-accent-main selection:text-crust font-jetbrains">
       <HeaderBar />
       <div className="relative z-0 w-full overflow-hidden" style={{ height: `calc(100vh - ${TASKBAR_HEIGHT}px)`}}>
         <div className="p-4 flex flex-col gap-4">
