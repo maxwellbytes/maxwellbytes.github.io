@@ -1,4 +1,3 @@
-// components/desktop/window/WindowBody.tsx
 'use client';
 import { useRef, useLayoutEffect } from 'react';
 
@@ -11,7 +10,7 @@ interface WindowBodyProps {
 
 export function WindowBody({ children, onMeasured } : WindowBodyProps) {
   return (
-    <div className="window-body overflow-auto flex-1 min-h-0 bg-base">
+    <div className="snap-y scrollbar-thumb-accent-main scrollbar-thin window-body overflow-auto flex-1 min-h-0 bg-base">
       {children}
     </div>
   )

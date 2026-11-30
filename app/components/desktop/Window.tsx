@@ -1,4 +1,3 @@
-// components/desktop/window/Window.tsx
 'use client';
 import { useRef, useState } from 'react';
 import Draggable from 'react-draggable';
@@ -57,9 +56,10 @@ export function Window({
       bounds="parent"
       disabled={isMaximized}
     >
+      {/* change border color? */}
       <div
         ref={nodeRef}
-        className={`scrollbar-thumb-sky window border border-surface1 shadow-xl/30 rounded-md resize overflow-hidden flex flex-col ${isMaximized ? 'fixed inset-0 w-screen h-screen' : 'absolute'}`}
+        className={`scrollbar-thumb-sky window border border-black/50 shadow-xl shadow-black/30 rounded-md resize overflow-hidden flex flex-col ${isMaximized ? 'fixed inset-0 w-screen h-screen' : 'absolute'}`}
         style={{ zIndex, width, height }}
         onMouseDown={onFocus}
         onClick={onFocus}

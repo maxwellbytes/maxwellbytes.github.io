@@ -1,4 +1,4 @@
-'use client' //is needed??
+'use client'
 import { createContext, useContext, useReducer, ReactNode } from 'react';
 import { WindowState, AppType } from '@/lib/types';
 import { APP_DEFAULT_BOUNDS } from '@/lib/constants';
@@ -57,8 +57,8 @@ function reducer(state: State, action: Action): State {
                 id: `${action.appType}-${Date.now()}`,
                 appType: action.appType,
                 title: action.title,
-                x: 400 + state.windows.length * 24,
-                y: -150 + state.windows.length * 24,
+                x: 150 + state.windows.length * 24,
+                y: -250 + state.windows.length * 24,
                 width,
                 height,
                 zIndex: state.nextZIndex,
@@ -108,6 +108,7 @@ function reducer(state: State, action: Action): State {
                             ...(w.prevBounds ?? {}),
                             isMaximized: false,
                             prevBounds: undefined,
+                            //Zindex: state.nextZIndex + 1
                         };
                     } else {
                         //stash current bounds then fill all available space
@@ -119,6 +120,7 @@ function reducer(state: State, action: Action): State {
                             width: action.viewport?.width ?? w.width,
                             height: action.viewport?.height ?? w.height,
                             isMaximized: true,
+                            //Zindex: state.nextZIndex + 1 handle focus some other way
                         };
                     }
                 }),

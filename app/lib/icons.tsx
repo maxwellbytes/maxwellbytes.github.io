@@ -33,6 +33,42 @@ export function WelcomeIcon({size = 16}: {size?: number}) {
     )
 }
 
+export function BatteryIcon({className = ''}: {className?: string}) {
+    return (
+        <svg 
+        viewBox="0 0 24 24" 
+        xmlns="http://www.w3.org/2000/svg" 
+        fill="currentColor"
+        className={`inline-block w-[1em] align-middle ${className}`}>
+            <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
+            <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g>
+            <g id="SVGRepo_iconCarrier">
+                <path d="M24,0V24H0V0Z" fill="none">
+                </path> <path d="M14,7H3.34A1.34,1.34,0,0,0,2,8.33v7.33A1.34,1.34,0,0,0,3.33,17H14Z">
+                </path>
+                <path d="M20,10V8.33A1.34,1.34,0,0,0,18.67,7H14V17h4.67A1.34,1.34,0,0,0,20,15.67V14h2V10Z" fillOpacity="0.3">
+                </path>
+            </g>
+        </svg>
+    )
+}
+
+export function HomeIcon({className = ''}: {className?: string}) {
+    return (
+        <svg 
+        fill="currentColor" 
+        className={`inline-block w-[1em] align-middle ${className}`}
+        viewBox="0 0 24 24" 
+        xmlns="http://www.w3.org/2000/svg">
+            <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
+            <g id="SVGRepo_tracerCarrier" strokeLinecap="round" strokeLinejoin="round"></g>
+            <g id="SVGRepo_iconCarrier">
+                <path d="M5,21H19a3,3,0,0,0,3-3V6a3,3,0,0,0-3-3H5A3,3,0,0,0,2,6V18A3,3,0,0,0,5,21ZM4,6A1,1,0,0,1,5,5H19a1,1,0,0,1,1,1V18a1,1,0,0,1-1,1H5a1,1,0,0,1-1-1Z"></path>
+            </g>
+        </svg>
+    )
+}
+
 export const ICONS: Record<string, React.FC<{size?:number}>> = {
     resume: ResumeIcon,
     projects: ProjectsIcon,

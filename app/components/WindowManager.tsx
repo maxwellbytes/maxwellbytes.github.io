@@ -1,12 +1,7 @@
-// components/desktop/WindowManager.tsx
 'use client';
 import { useDesktop } from '@/context/DesktopContext';
 import { Window } from '@/components/desktop/Window';
-import ResumeApp  from '@/components/apps/ResumeApp'
-import ProjectsApp from '@/components/apps/ProjectsApp';
-import AboutApp from '@/components/apps/AboutApp';
-import SettingsApp from '@/components/apps/SettingsApp';
-import { TASKBAR_HEIGHT, APP_MAP } from '@/lib/constants';
+import { TASKBAR_HEIGHT, DESKTOP_APP_MAP } from '@/lib/constants';
 
 /* Used to be like this. Now I use contants.ts. Leaving this until I decide which approach to take
 const appMap = {
@@ -22,7 +17,7 @@ export function WindowManager() {
   return (
     <>
       {windows.filter(w => !w.isMinimized).map((w) => {
-        const AppContent = APP_MAP[w.appType];
+        const AppContent = DESKTOP_APP_MAP[w.appType];
         return (
           <Window
             key={w.id}

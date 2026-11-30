@@ -1,22 +1,25 @@
-import ResumeApp from "@/components/apps/ResumeApp";
-import ProjectsApp from "@/components/apps/ProjectsApp";
-import AboutApp from "@/components/apps/AboutApp";
-import SettingsApp from "@/components/apps/SettingsApp";
-import WelcomeApp from "@/components/apps/WelcomeApp";
+import ResumeDesktopApp from "@/components/apps/resume/ResumeDesktop";
+import ProjectsDesktopApp from "@/components/apps/projects/ProjectsDesktop";
+import AboutDesktopApp from "@/components/apps/about/AboutDesktop";
+import SettingsApp from "@/components/apps/settings/SettingsDesktop";
+import WelcomeDesktopApp from "@/components/apps/WelcomeDesktop";
 
-
+//remove once i verify im not using it but im too locked in on other things rn
 export const COLOR_LIST = {
     'inFocus': '#fab387',
     'unFocus': '#94e2d5'
 }
+
 export const TASKBAR_HEIGHT = 48; //in px
 
-export const APP_MAP = {
-    resume: ResumeApp,
-    projects: ProjectsApp,
-    about: AboutApp,
+//probably remove ICON_MAP and SVG_MAP
+
+export const DESKTOP_APP_MAP = {
+    resume: ResumeDesktopApp,
+    projects: ProjectsDesktopApp,
+    about: AboutDesktopApp,
     settings: SettingsApp,
-    welcome: WelcomeApp,
+    welcome: WelcomeDesktopApp,
 };
 
 export const ICON_MAP = {
@@ -32,9 +35,9 @@ export const SVG_MAP = {
 }
 
 export const APP_DEFAULT_BOUNDS = {
-    resume: { width: 1080, height: 720 },
-    projects: { width: 640, height: 420 },
+    resume: { width: 758, height: 552 },
+    projects: { width: 1080, height: 629 },
     about: { width: 953, height: 635 },
-    settings: { width: 710, height: 545 },
+    settings: { width: 717, height: 473 },
     welcome: { width: 560, height: 360 },
 } as const;

@@ -9,10 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "next": "16.2.10",
+    "next": "16.3.6",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "react-draggable": "^4.7.1"
+    "react-draggable": "^4.7.1",
+    "usehooks-ts": "^3.1.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

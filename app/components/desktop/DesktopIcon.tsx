@@ -4,7 +4,6 @@ import { AppType } from '@/lib/types';
 import { ICON_MAP } from '@/lib/constants';
 import { ICONS } from '@/lib/icons';
 
-
 //const imageSrc = IMAGE_MAP[label] || IMAGE_MAP.default;
 export function DesktopIcon({ appType, label }: { appType: AppType; label: string }) {
     const { openWindow } = useDesktop();
@@ -14,11 +13,13 @@ export function DesktopIcon({ appType, label }: { appType: AppType; label: strin
     return (
         <button
             onClick={() => openWindow(appType, label)}
-            className="flex flex-col gap-4 items-center w-20 text-xs"
+            className="cursor-pointer group flex flex-col gap-4 items-center w-20 text-xs"
         >
             <div className="flex flex-col items-center">
-            <Icon size={40} />
-            {label}
+                <span className="text-accent-main transition duration-200 ease-in-out group-hover:text-accent-secondary">
+                    <Icon size={40} />
+                </span>
+            <strong className="text-text transition duration-200 ease-in-out group-hover:text-accent-secondary">{label}</strong>
             </div>
         </button>
     );

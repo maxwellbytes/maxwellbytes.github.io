@@ -1,6 +1,5 @@
 'use client'
 
-
 import { Suspense, useEffect, useState  } from 'react'
 import { useHydration } from '@/components/hooks/useHydration'
 
@@ -27,7 +26,7 @@ export function LocalTime({ date }: { date:Date | string | number }) {
                 hour: 'numeric',
                 minute: '2-digit',
             })}
-                {hydrated ? '' : ' (UTC)'}
+                {/* {hydrated ? '' : ''} */}
             </time>
         </Suspense>
     )
